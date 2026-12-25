@@ -2,7 +2,7 @@
 
 A Codex skill for artist sites, portfolios, and cultural websites. It adapts the Ölme musician site’s poster-scale type, bold colour fields, tactile galleries, and scroll transitions.
 
-![Mara Vale’s portrait ripples toward the right while the studio biography stays in place.](demo/liquid-scroll.jpg)
+![Jakob Ulmestrand’s portrait ripples toward the right on the Ölme About page.](skills/visual-styles-simple-fun/references/images/portrait-transition.jpg)
 
 ## Install in Codex
 
@@ -34,13 +34,15 @@ Mention `$visual-styles-simple-fun` in your Codex prompt. Give it your content, 
 
 ## Try the visual example
 
-Open [`demo/index.html`](demo/index.html) from your local clone in a browser. On GitHub, you can also download the HTML file from its file view and open it locally. Its fonts, photo, styling, and scripts are embedded, so it works offline.
+The [Ölme website](https://jakobulmestrand.com/) shows the original design system in context. Look for the poster-scale name on the homepage, recordings framed as CDs in Projects, and the blue event listings.
 
-**Mara Vale** is a fictional printmaker’s portfolio with a cream studio section, orange print gallery, and blue footer. On a laptop or desktop, scroll past **Into the studio** to see the wide portrait ripple, shrink, and float beside the biography. Scroll back to reverse it. Click a print to open its details. On narrow or short screens, and when reduced motion is enabled, the portrait stays above the text.
+On the [live About page](https://jakobulmestrand.com/about/), scroll down on a tablet or desktop to see the full-width portrait ripple, shrink, and settle beside Jakob’s biography. Scroll back up to reverse the transition. On small screens and with reduced motion enabled, the image stays above the text.
+
+To try the same effect offline, open [`demo/index.html`](demo/index.html) from your local clone or download the file from GitHub and open it in your browser. This standalone copy contains the original About page’s photo, fonts, typography, and scroll effects. Its links to the rest of the site open the live pages.
 
 ## What’s in the repo
 
 - [Skill instructions](skills/visual-styles-simple-fun/SKILL.md) cover when to use the style and how to adapt it.
 - [Design system](skills/visual-styles-simple-fun/references/design-system.md) includes palette, typography, spacing, and reference screenshots.
 - [Motion guide](skills/visual-styles-simple-fun/references/motion.md) explains the liquid crop, sticky portrait, hero-to-header handoff, and horizontal gallery.
-- [Standalone demo](demo/index.html) is an interactive example of the skill.
+- [Standalone About page](demo/index.html) lets you try the original liquid scroll transition.
