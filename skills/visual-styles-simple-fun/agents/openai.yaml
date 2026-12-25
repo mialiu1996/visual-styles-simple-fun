@@ -1,0 +1,4 @@
+interface:
+  display_name: "visual-styles:simple-fun"
+  short_description: "Playful editorial websites with purposeful motion"
+  default_prompt: "Use $visual-styles-simple-fun to give this site poster-scale type, bold colour and scroll effects that make the content easier to explore."
