@@ -2,11 +2,13 @@
 
 A Codex skill for artist sites, portfolios, and cultural websites. It adapts the Ölme musician site’s poster-scale type, bold colour fields, tactile galleries, and scroll transitions.
 
-![Jakob Ulmestrand’s portrait ripples toward the right on the Ölme About page.](skills/visual-styles-simple-fun/references/images/portrait-transition.jpg)
+[![Soft Signal’s lime title over a cobalt gallery with an inflatable sculpture.](docs/assets/preview.jpg)](https://mialiu1996.github.io/visual-styles-simple-fun/)
+
+[Try the Soft Signal demo](https://mialiu1996.github.io/visual-styles-simple-fun/)
 
 ## Install in Codex
 
-Clone this repository. For a private repository, use a GitHub account that has access.
+Clone the public repository.
 
 ```sh
 git clone https://github.com/mialiu1996/visual-styles-simple-fun.git
@@ -32,7 +34,17 @@ Mention `$visual-styles-simple-fun` in your Codex prompt. Give it your content, 
 
 > Use $visual-styles-simple-fun to design a portfolio for my ceramics studio. Use my workshop photo for a liquid scroll transition into the biography, and make the collection browsable in a horizontal gallery.
 
-## Try the visual example
+## Soft Signal
+
+Soft Signal is a fictional exhibition for experimental materials and interactive installations. It applies the same design system with a new palette, poster-scale type, and an installation photo that ripples into place beside the exhibition text. The works gallery opens individual details, and the programme expands by date.
+
+Scroll down on a tablet or desktop to see the image change shape, then scroll back to reverse it. On narrow or short screens, and when reduced motion is enabled, the image stays in the stacked layout.
+
+![Mid-scroll, the image curves inward at the edges as it moves above and to the right of the exhibition text.](docs/assets/liquid-scroll.jpg)
+
+To explore the code locally, open [`docs/index.html`](docs/index.html) in your browser from the cloned repository. The CSS, JavaScript, and media are included.
+
+## Original reference
 
 The [Ölme website](https://jakobulmestrand.com/) shows the original design system in context. Look for the poster-scale name on the homepage, recordings framed as CDs in Projects, and the blue event listings.
 
@@ -45,4 +57,5 @@ To try the same effect offline, open [`demo/index.html`](demo/index.html) from y
 - [Skill instructions](skills/visual-styles-simple-fun/SKILL.md) cover when to use the style and how to adapt it.
 - [Design system](skills/visual-styles-simple-fun/references/design-system.md) includes palette, typography, spacing, and reference screenshots.
 - [Motion guide](skills/visual-styles-simple-fun/references/motion.md) explains the liquid crop, sticky portrait, hero-to-header handoff, and horizontal gallery.
-- [Standalone About page](demo/index.html) lets you try the original liquid scroll transition.
+- [Soft Signal example](docs/index.html) shows how the style can be adapted to a new project.
+- [Standalone Ölme About page](demo/index.html) lets you try the original liquid scroll transition.
